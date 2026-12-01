@@ -24,7 +24,7 @@ Open `http://localhost:3001`.
 
 ## Public Webhook `curl` Example
 ```bash
-curl -X POST https://<your-live-app-url>/api/ingest \
+curl -X POST https://lead-triage-pipeline-r9tl.onrender.com/api/ingest \
   -H "Content-Type: application/json" \
   -d '{
     "source": "email",
